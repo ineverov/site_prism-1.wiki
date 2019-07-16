@@ -105,3 +105,8 @@ Picsolve
 [![TINYpulse](https://www.tinypulse.com/hubfs/tinypulse-logo.png?t=1518221858300)](https://www.tinypulse.com)
 
 [![Doximity](https://engineering.doximity.com/assets/marketing/logo-doximity-4fd381640ec86c0f817862608a79930d63241756d28600b21c8c9d78148e4d1a.svg)](https://engineering.doximity.com/)
+
+[![Barclays](https://www.brimg.net/system/img/inst/7987_hires_logo_2x.png)](https://barclays.com/)
+
+[![OntheBeach](https://d1ic4altzx8ueg.cloudfront.net/finder-us/wp-uploads/sites/3/2018/12/Onthebeach-logo-250x250.png)](https://onthebeach.co.uk/)
+
